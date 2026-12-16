@@ -1,32 +1,57 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ===================== ANIMATED HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:10b981&height=200&section=header&text=Yaksh%20Jain&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20Data%20Analyst&descSize=20&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0ea5e9,100:10b981&height=230&section=header&text=Yaksh%20Jain&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=MERN%20Stack%20Developer%20%2B%20Data%20Analyst&descSize=20&descAlignY=58" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=620&lines=Building+full+stack+apps+with+MongoDB%2C+Express%2C+React+%26+Node+%E2%9A%99%EF%B8%8F;Turning+raw+data+into+insights+%F0%9F%93%8A;B.Tech+CSE+%7C+Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&height=45&lines=%3E+npm+run+build+%E2%86%92+full+stack+apps+%E2%9A%99%EF%B8%8F;%3E+df.describe%28%29+%E2%86%92+insights+from+data+%F0%9F%93%8A;%3E+SELECT+*+FROM+curiosity+WHERE+passion+%3D+true%3B;%3E+MongoDB+%2B+Express+%2B+React+%2B+Node+%F0%9F%9A%80;%3E+Open+to+internships+%F0%9F%92%BC" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Open%20to-Internships-10b981?style=flat-square" />
-<img src="https://img.shields.io/badge/Based%20in-Udaipur%2C%20India-0ea5e9?style=flat-square" />
-<img src="https://img.shields.io/badge/B.Tech-CSE%20(2023--2027)-0f172a?style=flat-square" />
+<img src="https://img.shields.io/badge/Open%20to-Internships-10b981?style=for-the-badge&labelColor=020617" />
+<img src="https://img.shields.io/badge/Udaipur-India-0ea5e9?style=for-the-badge&labelColor=020617" />
+<img src="https://img.shields.io/badge/B.Tech-CSE%202023--2027-6366f1?style=for-the-badge&labelColor=020617" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 whoami
 
-I'm a **B.Tech Computer Science student** who sits at the intersection of two worlds:
+```js
+const yaksh = {
+  roles: ["MERN Stack Developer", "Data Analyst"],
+  education: "B.Tech CSE (2023 - 2027)",
+  location: "Udaipur, Rajasthan, India",
+  stack: ["MongoDB", "Express", "React", "Node.js"],
+  dataTools: ["Python", "Pandas", "NumPy", "PostgreSQL", "Excel", "Power BI"],
+  lookingFor: "Full Stack Developer / Data Analyst internships",
+  motto: "Code builds the product. Data proves it works.",
+};
+```
 
-- 💻 **MERN Stack Developer**: I build fast, responsive, full stack web applications from database to UI.
-- 📊 **Data Analyst**: I clean, analyze and visualize data to uncover insights that drive decisions.
+---
 
-> *"Code brings ideas to life. Data tells the story."*
+## 🔄 From Raw Data to Live Dashboard
 
-🎯 **Currently looking for:** Full Stack Developer / Data Analyst internships.
+> *How my two skill sets work together:*
+
+```mermaid
+flowchart LR
+    A[("🗃️ Raw Data<br/>CSV · SQL · APIs")] --> B["🧹 Clean<br/>Pandas · NumPy"]
+    B --> C["🔍 Analyze<br/>SQL · Excel"]
+    C --> D["📊 Visualize<br/>Power BI · Matplotlib"]
+    D --> E["⚙️ Serve<br/>Node · Express · MongoDB"]
+    E --> F["💻 Deliver<br/>React Dashboard"]
+
+    style A fill:#020617,stroke:#0ea5e9,color:#e2e8f0
+    style B fill:#020617,stroke:#10b981,color:#e2e8f0
+    style C fill:#020617,stroke:#10b981,color:#e2e8f0
+    style D fill:#020617,stroke:#10b981,color:#e2e8f0
+    style E fill:#020617,stroke:#0ea5e9,color:#e2e8f0
+    style F fill:#020617,stroke:#0ea5e9,color:#e2e8f0
+```
 
 ---
 
@@ -54,13 +79,13 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 | Area | What I do |
 |------|-----------|
 | 🎨 **Frontend** | Responsive, component-based UIs with React, Vite, Tailwind CSS & MUI |
-| 🧠 **State Management** | Managing app-wide state cleanly with Context API & React hooks |
-| ⚙️ **Backend** | Scalable server-side apps and REST APIs with Node.js, Express.js & NestJS |
-| 🗄️ **Databases** | Schema design & queries in MongoDB (NoSQL) and MySQL / PostgreSQL (SQL) |
-| 🔐 **Auth & Security** | Secure login and protected routes using JWT-based authentication |
-| 🔌 **API Development** | Building and testing REST APIs end to end with Postman |
-| 📱 **Mobile** | Cross-platform app development with React Native |
-| 🚀 **DevOps & Deployment** | Version control with Git & GitHub, CI/CD with GitHub Actions, hosting on Vercel |
+| 🧠 **State Management** | Clean app-wide state with Context API & React hooks |
+| ⚙️ **Backend** | REST APIs and server-side apps with Node.js, Express.js & NestJS |
+| 🗄️ **Databases** | MongoDB (NoSQL) and MySQL / PostgreSQL (SQL) |
+| 🔐 **Auth & Security** | JWT-based authentication and protected routes |
+| 🔌 **API Testing** | Building and testing REST APIs end to end with Postman |
+| 📱 **Mobile** | Cross-platform apps with React Native |
+| 🚀 **Deployment** | Git & GitHub, CI/CD with GitHub Actions, hosting on Vercel |
 
 ---
 
@@ -83,13 +108,13 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 
 | Area | What I do |
 |------|-----------|
-| 🧹 **Data Cleaning** | Handling missing values, duplicates, outliers & type fixes with Pandas |
-| 🔍 **EDA** | Exploring distributions, correlations & trends with NumPy, Pandas, Seaborn |
-| 🗄️ **SQL** | Joins, CTEs, window functions & aggregations in PostgreSQL / MySQL |
-| 📈 **Visualization** | Interactive dashboards in Power BI; charts with Matplotlib & Seaborn |
+| 🧹 **Data Cleaning** | Missing values, duplicates, outliers & type fixes with Pandas |
+| 🔍 **EDA** | Distributions, correlations & trends with NumPy, Pandas, Seaborn |
+| 🗄️ **SQL** | Joins, CTEs, window functions & aggregations |
+| 📈 **Visualization** | Dashboards in Power BI; charts with Matplotlib & Seaborn |
 | 📑 **Reporting** | Pivot tables, formulas & dashboards in Excel |
-| 📐 **Statistics** | Descriptive stats, hypothesis testing & A/B testing basics |
-| 🗣️ **Storytelling** | Turning numbers into clear, actionable business insights |
+| 📐 **Statistics** | Descriptive stats, hypothesis testing, A/B testing basics |
+| 🗣️ **Storytelling** | Turning numbers into clear, actionable insights |
 
 ---
 
@@ -114,16 +139,32 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 
 ## 🚀 Featured Projects
 
-| Project | Description | Focus |
-|---------|-------------|-------|
-| 🩺 **[Cure AI](https://github.com/yakshjain565)** | AI-powered healthcare chatbot that answers health queries conversationally | Full Stack · AI |
-| 📄 **[CVision](https://github.com/yakshjain565)** | AI resume analyzer that evaluates resumes and surfaces improvement insights | Full Stack · AI · Analytics |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> 🔗 Replace the project links above with the direct repo URLs.
+### 🩺 [Cure AI](https://github.com/yakshjain565)
+AI-powered healthcare chatbot that answers health queries conversationally.
+
+`Full Stack` `AI` `Chatbot`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 [CVision](https://github.com/yakshjain565)
+AI resume analyzer that evaluates resumes and surfaces improvement insights.
+
+`Full Stack` `AI` `Analytics`
+
+</td>
+</tr>
+</table>
+
+> 🔗 Replace the two project links above with your direct repo URLs.
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Analytics
 
 <div align="center">
 
@@ -133,6 +174,10 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=yakshjain565&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yakshjain565&bg_color=0d1117&color=22d3ee&line=10b981&point_color=ffffff&area=true&area_color=0ea5e9&hide_border=true&title_color=22d3ee" width="95%" />
 
 </div>
 
@@ -151,7 +196,7 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 
 📫 *Open to internships, collaborations and full stack / data opportunities.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0ea5e9,100:0f172a&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,40:0ea5e9,100:020617&height=110&section=footer&animation=fadeIn" width="100%" />
 
 [![Profile Views](https://komarev.com/ghpvc/?username=yakshjain565&label=Profile%20Views&color=0ea5e9&style=flat-square)](https://github.com/yakshjain565)
 
