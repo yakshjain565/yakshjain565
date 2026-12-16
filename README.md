@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:10b981&height=200&section=header&text=Yaksh%20Jain&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20MERN%20Stack%20Developer&descSize=20&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:10b981&height=200&section=header&text=Yaksh%20Jain&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20Data%20Analyst&descSize=20&descAlignY=60" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=620&lines=Turning+raw+data+into+insights+%F0%9F%93%8A;Building+full+stack+apps+with+MongoDB%2C+Express%2C+React+%26+Node+%E2%9A%99%EF%B8%8F;B.Tech+CSE+%7C+Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=620&lines=Building+full+stack+apps+with+MongoDB%2C+Express%2C+React+%26+Node+%E2%9A%99%EF%B8%8F;Turning+raw+data+into+insights+%F0%9F%93%8A;B.Tech+CSE+%7C+Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,40 +21,12 @@
 
 I'm a **B.Tech Computer Science student** who sits at the intersection of two worlds:
 
-- 📊 **Data Analyst**: I clean, analyze and visualize data to uncover insights that drive decisions.
 - 💻 **MERN Stack Developer**: I build fast, responsive, full stack web applications from database to UI.
+- 📊 **Data Analyst**: I clean, analyze and visualize data to uncover insights that drive decisions.
 
-> *"Data tells the story. Code brings it to life."*
+> *"Code brings ideas to life. Data tells the story."*
 
-🎯 **Currently looking for:** Data Analyst / Full Stack Developer internships.
-
----
-
-## 📊 Data Analyst Toolkit
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-
-
-</div>
-
-| Area | What I do |
-|------|-----------|
-| 🧹 **Data Cleaning** | Handling missing values, duplicates, outliers & type fixes with Pandas |
-| 🔍 **EDA** | Exploring distributions, correlations & trends with NumPy, Pandas, Seaborn |
-| 🗄️ **SQL** | Joins, CTEs, window functions & aggregations in PostgreSQL / MySQL |
-| 📈 **Visualization** | Interactive dashboards in Power BI; charts with Matplotlib & Seaborn |
-| 📑 **Reporting** | Pivot tables, formulas & dashboards in Excel |
-| 📐 **Statistics** | Descriptive stats, hypothesis testing & A/B testing basics |
-| 🗣️ **Storytelling** | Turning numbers into clear, actionable business insights |
+🎯 **Currently looking for:** Full Stack Developer / Data Analyst internships.
 
 ---
 
@@ -78,13 +50,51 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 
 </div>
 
+| Area | What I do |
+|------|-----------|
+| 🎨 **Frontend** | Responsive, component-based UIs with React, Vite, Tailwind CSS & MUI |
+| 🧠 **State Management** | Managing app-wide state cleanly with Context API & React hooks |
+| ⚙️ **Backend** | Scalable server-side apps and REST APIs with Node.js, Express.js & NestJS |
+| 🗄️ **Databases** | Schema design & queries in MongoDB (NoSQL) and MySQL / PostgreSQL (SQL) |
+| 🔐 **Auth & Security** | Secure login and protected routes using JWT-based authentication |
+| 🔌 **API Development** | Building and testing REST APIs end to end with Postman |
+| 📱 **Mobile** | Cross-platform app development with React Native |
+| 🚀 **DevOps & Deployment** | Version control with Git & GitHub, CI/CD with GitHub Actions, hosting on Vercel |
+
+---
+
+## 📊 Data Analyst Toolkit
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+
+</div>
+
+| Area | What I do |
+|------|-----------|
+| 🧹 **Data Cleaning** | Handling missing values, duplicates, outliers & type fixes with Pandas |
+| 🔍 **EDA** | Exploring distributions, correlations & trends with NumPy, Pandas, Seaborn |
+| 🗄️ **SQL** | Joins, CTEs, window functions & aggregations in PostgreSQL / MySQL |
+| 📈 **Visualization** | Interactive dashboards in Power BI; charts with Matplotlib & Seaborn |
+| 📑 **Reporting** | Pivot tables, formulas & dashboards in Excel |
+| 📐 **Statistics** | Descriptive stats, hypothesis testing & A/B testing basics |
+| 🗣️ **Storytelling** | Turning numbers into clear, actionable business insights |
+
 ---
 
 ## 🛠️ Languages & Tools
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
@@ -136,7 +146,7 @@ I'm a **B.Tech Computer Science student** who sits at the intersection of two wo
 
 <br/>
 
-📫 *Open to internships, collaborations and data / full stack opportunities.*
+📫 *Open to internships, collaborations and full stack / data opportunities.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0ea5e9,100:0f172a&height=100&section=footer" width="100%" />
 
